@@ -1,4 +1,4 @@
-# Wardencraft
+# Wardencraft: three defensive security tools in Python
 
 Three small Python tools for everyday security: safe sign-in, spotting password guessing, and checking files.
 

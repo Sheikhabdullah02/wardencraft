@@ -18,6 +18,8 @@ python accounts.py login amna
 
 ## Password guessing
 
+![Two addresses reported from the example log, one marked high](guesses.png)
+
 ```bash
 python logwatch.py examples/auth.log --threshold 3
 ```
